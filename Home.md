@@ -63,5 +63,4 @@ of spiking neurons. <i>IEEE International Symposium on Circuits and
 Systems, 2000, </i>4, 405 -408. <a href="../mypapers/thorpe.pdf" target="_blank">Author's PDF</a>, <a href="http://ieeexplore.ieee.org/iel5/6910/18613/00858774.pdf?isNumber=18613&prod=CNF&arnumber=858774&arSt=405&ared=408+vol.4&arAuthor=Thorpe%2C+S.J.%3B+Delorme%2C+A.%3B+Van+Rullen%2C+R.%3B+Paquier%2C+W.%3B"target="_blank">journal's link</a>.</font> 
 * Delorme, A., Gautrais, J., VanRullen, R., 
 &amp; Thorpe, S.J. (1999). SpikeNET: A simulator for modeling large networks 
-of integrate and fire neurons. <i>Neurocomputing</i>, 26-27, 989-996. <a
- href="../mypapers/Delorme99.pdf">Author's PDF</a>, <a href="http://www.sciencedirect.com/science?_ob=GatewayURL&_origin=compsciportal&_method=citationSearch&_urlversion=4&_version=1&_piikey=S0925231299000958&md5=bfcb0ba39bf9beaf840e220ad7601923" target="_blank">Science Direct</a>.
+of integrate and fire neurons. <i>Neurocomputing</i>, 26-27, 989-996. <a  href="../mypapers/Delorme99.pdf">Author's PDF</a>, <a href="http://www.sciencedirect.com/science?_ob=GatewayURL&_origin=compsciportal&_method=citationSearch&_urlversion=4&_version=1&_piikey=S0925231299000958&md5=bfcb0ba39bf9beaf840e220ad7601923" target="_blank">Science Direct</a>.
